@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="centro-btn">
+        <div class="box-button">
+            <div class="button" onclick="tocarAudio()" style="background-color: red;"><span>CLICK</span></div>
+            <audio id="meuAudio" src="buzzer-error.mp3"></audio>
+        </div>
+
+    </div>
+    <div class="centro-btn">
+        <div class="box-button" >
+            <div class="button" onclick="tocarAcerto()" style="background-color: green;"><span>CLICK</span></div>
+            <audio id="meuAudioAcerto" src="acerto.mp3"></audio>
+        </div>
+        
+
+
+    </div>
+
+    <script>
+        function tocarAudio() {
+            const audio = document.getElementById("meuAudio");
+            audio.play();
+        }
+        function tocarAcerto() {
+            const audio = document.getElementById("meuAudioAcerto");
+            audio.play();
+        }
+    </script>
+
+</body>
+
+</html>
